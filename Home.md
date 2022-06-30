@@ -26,6 +26,7 @@
 ## 4. VIDEO:
 
 ## 5. CONCLUSIONES:
+* Dentro de los temas de "Circuito en serie-paralelo" tenemos combinaciones de trayectorias para corriente dispuestas tanto en serie como en paralelo. Cabe recalcar que se puede resolver la mayoría de los problemas de análisis de circuitos resistivos si se conoce la ley de Ohm, las leyes de Kirchhoff, la fórmula del divisor de voltaje y la fórmula del divisor de corriente.
 
 ## 6. BIBLIOGRAFÍA
 Floyd, T. (2007). Principios de circuitos eléctricos. PEARSON Educación.
