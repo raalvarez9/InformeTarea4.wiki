@@ -2,10 +2,10 @@
 
 ## 1. OBJETIVOS:
 ### 1.1 Objetivo General:
-* Conocer sobre los circuitos en serie-paralelo y los teoremas de cirucitos y conversiones mediante la utilización del libro de Floyd "Principios de Circuitos Eléctricos"
+* Indagar acerca de los "Circuitos en serie-paralelo" y los "Teoremas de circuitos y conversiones" con la ayuda del libro de Floyd "Principios de Circuitos Eléctricos" para así tener en cuenta los temas a lo hora de aplicarlos de manera práctica.
 ### 1.2 Objetivo Específico:
-* Resumir los capítulos siete y ocho del libro de Floyd "Principios de Circuitos Eléctricos", para que de esta forma se pueda comprender de una mejor manera los temas descritos.
-* Aplicar los conocimientos adquiridos de los temas de circuitos en serie y circuitos en paralelo para la resolcuión de los ejercicos propuestos por el libro de Floyd.
+* Analizar y resumir los capítulos siete y ocho del libro de Floyd "Principios de Circuitos Eléctricos", para que, de esta forma se pueda entender los conocimientos que nos brinda el mismo.
+* Aplicar los conocimientos adquiridos en base a los temas de circuitos en serie y circuitos en paralelo para la resolución de los ejercicios propuestos por el libro de Floyd.
 ## 2. MARCO TEÓRICO:
 ### 2.1  Circuitos en serie-paralelo (CAPITULO 7)
 ![IMG-20220629-WA0108](https://user-images.githubusercontent.com/105696051/176576544-e296f416-ae49-4610-be46-595b4a143cea.jpg)
@@ -29,5 +29,4 @@
 
 ## 6. BIBLIOGRAFÍA
 Floyd, T. (2007). Principios de circuitos eléctricos. PEARSON Educación.
-
-https://drive.google.com/file/d/15UCq2JrPEKKB8SwajlmtTcE07nMiowaK/view?pli=1
+<p>https://drive.google.com/file/d/15UCq2JrPEKKB8SwajlmtTcE07nMiowaK/view?pli=1</p>
