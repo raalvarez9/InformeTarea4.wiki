@@ -2,10 +2,24 @@
 
 ## 1. OBJETIVOS:
 ### 1.1 Objetivo General:
-
+* Conocer sobre los circuitos en serie-paralelo y los teoremas de cirucitos y conversiones mediante la utilización del libro de Floyd "Principios de Circuitos Eléctricos"
 ### 1.2 Objetivo Específico:
-
+* Resumir los capítulos siete y ocho del libro de Floyd "Principios de Circuitos Eléctricos", para que de esta forma se pueda comprender de una mejor manera los temas descritos.
+* Aplicar los conocimientos adquiridos de los temas de circuitos en serie y circuitos en paralelo para la resolcuión de los ejercicos propuestos por el libro de Floyd.
 ## 2. MARCO TEÓRICO:
+### 2.1  Circuitos en serie-paralelo (CAPITULO 7)
+![IMG-20220629-WA0108](https://user-images.githubusercontent.com/105696051/176576544-e296f416-ae49-4610-be46-595b4a143cea.jpg)
+![IMG-20220629-WA0110](https://user-images.githubusercontent.com/105696051/176576550-62c29105-cf0d-4556-8da8-f4d77de7d543.jpg)
+![IMG-20220629-WA0111](https://user-images.githubusercontent.com/105696051/176576561-a86e09a7-fc6e-48fb-bb8f-0821e6473bdd.jpg)
+![IMG-20220629-WA0112](https://user-images.githubusercontent.com/105696051/176576564-b1478ea3-055c-4d55-8e4f-dbe730cf4a64.jpg)
+![IMG-20220629-WA0113](https://user-images.githubusercontent.com/105696051/176576571-d57dbeb0-d186-416c-b8fa-3a4b09b3f741.jpg)
+### 2.2  Teoremas de circuitos y conversiones (CAPITULO 8)
+![IMG-20220629-WA0115](https://user-images.githubusercontent.com/105696051/176576577-dd617193-8965-43ef-bf8a-37e902afdead.jpg)
+![IMG-20220629-WA0117](https://user-images.githubusercontent.com/105696051/176576583-b3630251-ae06-4d27-8a88-0c33ee425596.jpg)
+![IMG-20220629-WA0118](https://user-images.githubusercontent.com/105696051/176576587-98d176b5-13ae-4314-9ed4-0e83ed3817c6.jpg)
+![IMG-20220629-WA0119](https://user-images.githubusercontent.com/105696051/176576638-3a4b3f63-7a1a-4263-b96c-56fb7d185290.jpg)
+![IMG-20220629-WA0120](https://user-images.githubusercontent.com/105696051/176576646-a284d9bf-15c2-4f40-9e54-9591f7985ce6.jpg)
+![IMG-20220629-WA0121](https://user-images.githubusercontent.com/105696051/176576651-50718a2b-6f87-41b3-bbf0-156598d4eaf6.jpg)
 
 ## 3. EXPLICACIÓN Y RESOLUCIÓN DE EJERCICIOS:
 
@@ -14,3 +28,6 @@
 ## 5. CONCLUSIONES:
 
 ## 6. BIBLIOGRAFÍA
+Floyd, T. (2007). Principios de circuitos eléctricos. PEARSON Educación.
+
+https://drive.google.com/file/d/15UCq2JrPEKKB8SwajlmtTcE07nMiowaK/view?pli=1
